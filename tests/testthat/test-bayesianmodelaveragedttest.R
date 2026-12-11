@@ -16,11 +16,10 @@ test_that("Rows without a group are excluded", {
   options$mcmcDiagnosticsPlotUnequalVariances    <- FALSE
   options$plotsPooledEstimatesEffect             <- FALSE
   options$plotsPooledEstimatesUnequalVariances   <- FALSE
-  # few samples keep the test fast; the expected values come from a direct RoBTT fit with the same
-  # settings and seed in the same session, because Stan samples differ across OS
+  # Use the form's minimum warmup and sample counts in both fits. Stan draws can differ across OS.
   options$advancedMcmcChains     <- 2
-  options$advancedMcmcAdaptation <- 500
-  options$advancedMcmcSamples    <- 500
+  options$advancedMcmcAdaptation <- 1000
+  options$advancedMcmcSamples    <- 4000
   options$setSeed <- TRUE
   options$seed    <- 1
   set.seed(1)
@@ -38,7 +37,10 @@ test_that("Rows without a group are excluded", {
     prior_delta = RoBTT::prior("normal", list(mean = 0, sd = 1)),
     prior_rho   = RoBTT::prior("beta", list(alpha = 1, beta = 1)),
     prior_nu    = NULL,
-    chains = 2, warmup = 500, iter = 1000, seed = 1, silent = TRUE
+    chains = options$advancedMcmcChains,
+    warmup = options$advancedMcmcAdaptation,
+    iter = options$advancedMcmcAdaptation + options$advancedMcmcSamples,
+    seed = options$seed, silent = TRUE
   )))
   components <- summary(fit)[["components"]]
   jaspTools::expect_equal_tables(table[["data"]],
