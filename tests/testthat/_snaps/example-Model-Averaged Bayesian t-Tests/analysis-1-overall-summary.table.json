@@ -1,0 +1,64 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "BF": 45.5235174253976,
+      "models": "2/4",
+      "postProb": 0.9785054945253603,
+      "priorProb": 0.5,
+      "terms": "Effect"
+    },
+    {
+      "BF": 363.034674072947,
+      "models": "2/4",
+      "postProb": 0.9972530089268442,
+      "priorProb": 0.5,
+      "terms": "Heterogeneity"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "Warning:",
+      "text": "Model (4): There were 1 divergent transitions."
+    }
+  ],
+  "name": "mainSummary_overallSummary",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "terms",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "models",
+        "title": "Models",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "priorProb",
+        "title": "P(M)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "postProb",
+        "title": "P(M|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF",
+        "title": "Inclusion BF",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary"
+}

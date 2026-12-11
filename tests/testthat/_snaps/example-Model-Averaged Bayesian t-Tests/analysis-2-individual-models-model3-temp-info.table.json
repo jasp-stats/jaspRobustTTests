@@ -1,0 +1,50 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "BF": 0.0789593407935127,
+      "distribution": "normal",
+      "marglik": -88.87550402503086,
+      "postProb": 0.011154088756874396,
+      "priorProb": 0.125
+    }
+  ],
+  "footnotes": [],
+  "name": "individualModels_model3_tempInfo",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "distribution",
+        "title": "Distribution",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "priorProb",
+        "title": "P(M)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "postProb",
+        "title": "P(M|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "marglik",
+        "title": "log(MargLik)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF",
+        "title": "Inclusion BF",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Information"
+}

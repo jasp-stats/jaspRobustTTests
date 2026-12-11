@@ -1,0 +1,65 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "ess": 8909,
+      "lowerCI": 2.034667144120365,
+      "mean": 2.906347886841656,
+      "median": 2.655185356147891,
+      "rHat": 1.0002667704157544,
+      "terms": "Degrees of freedom (ν)",
+      "upperCI": 5.199955200737395
+    }
+  ],
+  "footnotes": [],
+  "name": "individualModels_model2_tempCoef",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "terms",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median",
+        "title": "Median",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCI",
+        "overTitle": "95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCI",
+        "overTitle": "95% CI",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "name": "ess",
+        "title": "ESS",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "rHat",
+        "title": "R-hat",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Estimates"
+}

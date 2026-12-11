@@ -1,0 +1,125 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "distribution": "normal",
+      "ess": 13241,
+      "number": 1,
+      "priorEffect": "Spike(0)",
+      "priorHeterogeneity": "Spike(0.5)",
+      "priorOutliers": "",
+      "rHat": 1.0002365047408772
+    },
+    {
+      "distribution": "t",
+      "ess": 2299,
+      "number": 2,
+      "priorEffect": "Spike(0)",
+      "priorHeterogeneity": "Spike(0.5)",
+      "priorOutliers": "Exponential(1)",
+      "rHat": 1.0021892259594463
+    },
+    {
+      "distribution": "normal",
+      "ess": 4860,
+      "number": 3,
+      "priorEffect": "Spike(0)",
+      "priorHeterogeneity": "Beta(1, 1)",
+      "priorOutliers": "",
+      "rHat": 1.0009408364281043
+    },
+    {
+      "distribution": "t",
+      "ess": 3558,
+      "number": 4,
+      "priorEffect": "Spike(0)",
+      "priorHeterogeneity": "Beta(1, 1)",
+      "priorOutliers": "Exponential(1)",
+      "rHat": 1.0007256524597867
+    },
+    {
+      "distribution": "normal",
+      "ess": 12698,
+      "number": 5,
+      "priorEffect": "Normal(0, 1)",
+      "priorHeterogeneity": "Spike(0.5)",
+      "priorOutliers": "",
+      "rHat": 1.0000798627174268
+    },
+    {
+      "distribution": "t",
+      "ess": 488,
+      "number": 6,
+      "priorEffect": "Normal(0, 1)",
+      "priorHeterogeneity": "Spike(0.5)",
+      "priorOutliers": "Exponential(1)",
+      "rHat": 1.0090359406187097
+    },
+    {
+      "distribution": "normal",
+      "ess": 7912,
+      "number": 7,
+      "priorEffect": "Normal(0, 1)",
+      "priorHeterogeneity": "Beta(1, 1)",
+      "priorOutliers": "",
+      "rHat": 1.0006934608668627
+    },
+    {
+      "distribution": "t",
+      "ess": 3431,
+      "number": 8,
+      "priorEffect": "Normal(0, 1)",
+      "priorHeterogeneity": "Beta(1, 1)",
+      "priorOutliers": "Exponential(1)",
+      "rHat": 1.0004853792198882
+    }
+  ],
+  "footnotes": [],
+  "name": "diagnostics_diagosticsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "number",
+        "title": "#",
+        "type": "integer"
+      },
+      {
+        "name": "distribution",
+        "title": "Distribution",
+        "type": "string"
+      },
+      {
+        "name": "priorEffect",
+        "overTitle": "Prior Distribution",
+        "title": "Effect",
+        "type": "string"
+      },
+      {
+        "name": "priorHeterogeneity",
+        "overTitle": "Prior Distribution",
+        "title": "Unequal variances",
+        "type": "string"
+      },
+      {
+        "name": "priorOutliers",
+        "overTitle": "Prior Distribution",
+        "title": "Outliers",
+        "type": "string"
+      },
+      {
+        "name": "ess",
+        "title": "min(ESS)",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "rHat",
+        "title": "max(R-hat)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Models Diagnostics Overview"
+}

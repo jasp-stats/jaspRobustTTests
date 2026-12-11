@@ -1,0 +1,74 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "ess": 9675,
+      "lowerCI": -2.149746304867947,
+      "mean": -1.2979831783359779,
+      "median": -1.2936827833693196,
+      "rHat": 1.0003943068673455,
+      "terms": "Effect size (δ)",
+      "upperCI": -0.48255248324672345
+    },
+    {
+      "ess": 8727,
+      "lowerCI": 0.17202051099401183,
+      "mean": null,
+      "median": 0.3043124317987027,
+      "rHat": 1.0006990693028655,
+      "terms": "Standard deviation ratio",
+      "upperCI": 0.5549039518968405
+    }
+  ],
+  "footnotes": [],
+  "name": "individualModels_model4_tempCoef",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "terms",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median",
+        "title": "Median",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCI",
+        "overTitle": "95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCI",
+        "overTitle": "95% CI",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "name": "ess",
+        "title": "ESS",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "rHat",
+        "title": "R-hat",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Estimates"
+}

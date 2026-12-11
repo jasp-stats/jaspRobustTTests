@@ -1,0 +1,110 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "BF": 0.00014853316775746575,
+      "distribution": "normal",
+      "marglik": -94.95405676769983,
+      "number": 1,
+      "postProb": 4.950860469586071e-05,
+      "priorEffect": "Spike(0)",
+      "priorHeterogeneity": "Spike(0.5)",
+      "priorOutliers": null,
+      "priorProb": 0.25
+    },
+    {
+      "BF": 0.06574488956069492,
+      "distribution": "normal",
+      "marglik": -88.8829566034131,
+      "number": 2,
+      "postProb": 0.02144499686995034,
+      "priorEffect": "Spike(0)",
+      "priorHeterogeneity": "Beta(1, 1)",
+      "priorOutliers": null,
+      "priorProb": 0.25
+    },
+    {
+      "BF": 0.008114335683649773,
+      "distribution": "normal",
+      "marglik": -90.95612905647408,
+      "number": 3,
+      "postProb": 0.002697482468466451,
+      "priorEffect": "Normal(0, 1)",
+      "priorHeterogeneity": "Spike(0.5)",
+      "priorOutliers": null,
+      "priorProb": 0.25
+    },
+    {
+      "BF": 121.00799831144438,
+      "distribution": "normal",
+      "marglik": -85.06518211731961,
+      "number": 4,
+      "postProb": 0.9758080120568938,
+      "priorEffect": "Normal(0, 1)",
+      "priorHeterogeneity": "Beta(1, 1)",
+      "priorOutliers": null,
+      "priorProb": 0.25
+    }
+  ],
+  "footnotes": [],
+  "name": "mainSummary_modelsSummary",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "number",
+        "title": "#",
+        "type": "integer"
+      },
+      {
+        "name": "distribution",
+        "title": "Distribution",
+        "type": "string"
+      },
+      {
+        "name": "priorEffect",
+        "overTitle": "Prior Distribution",
+        "title": "Effect",
+        "type": "string"
+      },
+      {
+        "name": "priorHeterogeneity",
+        "overTitle": "Prior Distribution",
+        "title": "Unequal variances",
+        "type": "string"
+      },
+      {
+        "name": "priorOutliers",
+        "overTitle": "Prior Distribution",
+        "title": "Outliers",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "priorProb",
+        "title": "P(M)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "postProb",
+        "title": "P(M|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "marglik",
+        "title": "log(MargLik)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF",
+        "title": "Inclusion BF",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Models Overview"
+}

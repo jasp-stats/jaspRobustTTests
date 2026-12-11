@@ -1,0 +1,85 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "BF": 56.8702388857981,
+      "models": "4/8",
+      "postProb": 0.982719960738832,
+      "priorProb": 0.5,
+      "terms": "Effect"
+    },
+    {
+      "BF": 21.517074889284327,
+      "models": "4/8",
+      "postProb": 0.9555892581555608,
+      "priorProb": 0.5,
+      "terms": "Heterogeneity"
+    },
+    {
+      "BF": 0.9422144123418201,
+      "models": "4/8",
+      "postProb": 0.48512378775202847,
+      "priorProb": 0.5,
+      "terms": "Outliers"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "Warning:",
+      "text": "Model (6): Minimum effective sample size was low (488)."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "Warning:",
+      "text": "Model (6): There were 2 divergent transitions."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "Warning:",
+      "text": "Model (7): There were 3 divergent transitions."
+    }
+  ],
+  "name": "mainSummary_overallSummary",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "terms",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "models",
+        "title": "Models",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "priorProb",
+        "title": "P(M)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "postProb",
+        "title": "P(M|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF",
+        "title": "Inclusion BF",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary"
+}
