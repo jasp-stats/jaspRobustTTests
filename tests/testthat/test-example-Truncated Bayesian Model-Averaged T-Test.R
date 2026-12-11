@@ -22,10 +22,9 @@ test_that("TruncatedBayesianModelAveragedTTest (analysis 2) results match", {
      0, 0.977396975731345, 0.998856736222883, 1, "Standard deviation ratio",
      1))
 
-  table <- results[["results"]][["mainSummary"]][["collection"]][["mainSummary_overallSummary"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(1.08483373931714, "2/4", 0.520345444751076, 0.5, "Effect", 0.0549563872172106,
-     "2/4", 0.0520935157918594, 0.5, "Heterogeneity"))
+  snapshotTableNode <- results[["results"]][["mainSummary"]][["collection"]][["mainSummary_overallSummary"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-2-overall-summary")
 
 })
 

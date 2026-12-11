@@ -1,0 +1,56 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "BF": 1.084820531880761,
+      "models": "2/4",
+      "postProb": 0.5203424061169957,
+      "priorProb": 0.5,
+      "terms": "Effect"
+    },
+    {
+      "BF": 0.054974825399503525,
+      "models": "2/4",
+      "postProb": 0.05211008270145019,
+      "priorProb": 0.5,
+      "terms": "Heterogeneity"
+    }
+  ],
+  "footnotes": [],
+  "name": "mainSummary_overallSummary",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "terms",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "models",
+        "title": "Models",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "priorProb",
+        "title": "P(M)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "postProb",
+        "title": "P(M|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF",
+        "title": "Inclusion BF",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary"
+}
