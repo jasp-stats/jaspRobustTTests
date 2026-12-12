@@ -1,0 +1,34 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "priorDelta": "Normal(0, 1)",
+      "priorNu": "Exponential(1)",
+      "priorRho": "Beta(1, 1)"
+    }
+  ],
+  "footnotes": [],
+  "name": "individualModels_model8_tempPriors",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "priorDelta",
+        "title": "Effect",
+        "type": "string"
+      },
+      {
+        "name": "priorRho",
+        "title": "Unequal variances",
+        "type": "string"
+      },
+      {
+        "name": "priorNu",
+        "title": "Outliers",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Priors"
+}

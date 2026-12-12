@@ -1,0 +1,81 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "lowerCI": -2.044473242098879,
+      "mean": -1.1258478414622497,
+      "median": -1.0987997752655918,
+      "terms": "Effect size (δ)",
+      "upperCI": -0.3386477806803679
+    },
+    {
+      "lowerCI": 0.17414400458961188,
+      "mean": 0.3652629807121768,
+      "median": 0.3361588660264357,
+      "terms": "Standard deviation ratio",
+      "upperCI": 0.7252626920043669
+    },
+    {
+      "lowerCI": 2.0764297993886136,
+      "mean": 3.1347693954740206,
+      "median": 2.855847112524105,
+      "terms": "Degrees of freedom (ν)",
+      "upperCI": 5.743779728118653
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The effect size corresponds to the standardized mean difference of group 'Control' - 'Markets'."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The standard deviation ratio corresponds to the ratio of standard deviations of group 'Control' / 'Markets'."
+    }
+  ],
+  "name": "mainSummary_conditionalSummary",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "terms",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median",
+        "title": "Median",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCI",
+        "overTitle": "95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCI",
+        "overTitle": "95% CI",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Conditional Estimates"
+}

@@ -1,0 +1,154 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "BF": 0.0001789210023053393,
+      "distribution": "normal",
+      "marglik": -94.95405676769983,
+      "number": 1,
+      "postProb": 2.5559489882257285e-05,
+      "priorEffect": "Spike(0)",
+      "priorHeterogeneity": "Spike(0.5)",
+      "priorOutliers": "",
+      "priorProb": 0.125
+    },
+    {
+      "BF": 0.001604747741189894,
+      "distribution": "t",
+      "marglik": -92.76048295919739,
+      "number": 2,
+      "postProb": 0.00022919713394385042,
+      "priorEffect": "Spike(0)",
+      "priorHeterogeneity": "Spike(0.5)",
+      "priorOutliers": "Exponential(1)",
+      "priorProb": 0.125
+    },
+    {
+      "BF": 0.0789593407935127,
+      "distribution": "normal",
+      "marglik": -88.87550402503086,
+      "number": 3,
+      "postProb": 0.011154088756874396,
+      "priorEffect": "Spike(0)",
+      "priorHeterogeneity": "Beta(1, 1)",
+      "priorOutliers": "",
+      "priorProb": 0.125
+    },
+    {
+      "BF": 0.041341078651294064,
+      "distribution": "t",
+      "marglik": -89.51725216041741,
+      "number": 4,
+      "postProb": 0.00587119388047214,
+      "priorEffect": "Spike(0)",
+      "priorHeterogeneity": "Beta(1, 1)",
+      "priorOutliers": "Exponential(1)",
+      "priorProb": 0.125
+    },
+    {
+      "BF": 0.009742021207322846,
+      "distribution": "normal",
+      "marglik": -90.95816244692115,
+      "number": 5,
+      "postProb": 0.001389783130085216,
+      "priorEffect": "Normal(0, 1)",
+      "priorHeterogeneity": "Spike(0.5)",
+      "priorOutliers": "",
+      "priorProb": 0.125
+    },
+    {
+      "BF": 0.31273803253448884,
+      "distribution": "t",
+      "marglik": -87.53156204051807,
+      "number": 6,
+      "postProb": 0.04276620209053245,
+      "priorEffect": "Normal(0, 1)",
+      "priorHeterogeneity": "Spike(0.5)",
+      "priorOutliers": "Exponential(1)",
+      "priorProb": 0.125
+    },
+    {
+      "BF": 7.064889234883532,
+      "distribution": "normal",
+      "marglik": -85.06809911006084,
+      "number": 7,
+      "postProb": 0.5023067808711343,
+      "priorEffect": "Normal(0, 1)",
+      "priorHeterogeneity": "Beta(1, 1)",
+      "priorOutliers": "",
+      "priorProb": 0.125
+    },
+    {
+      "BF": 5.417009908654435,
+      "distribution": "t",
+      "marglik": -85.20907819496134,
+      "number": 8,
+      "postProb": 0.43625719464708,
+      "priorEffect": "Normal(0, 1)",
+      "priorHeterogeneity": "Beta(1, 1)",
+      "priorOutliers": "Exponential(1)",
+      "priorProb": 0.125
+    }
+  ],
+  "footnotes": [],
+  "name": "mainSummary_modelsSummary",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "number",
+        "title": "#",
+        "type": "integer"
+      },
+      {
+        "name": "distribution",
+        "title": "Distribution",
+        "type": "string"
+      },
+      {
+        "name": "priorEffect",
+        "overTitle": "Prior Distribution",
+        "title": "Effect",
+        "type": "string"
+      },
+      {
+        "name": "priorHeterogeneity",
+        "overTitle": "Prior Distribution",
+        "title": "Unequal variances",
+        "type": "string"
+      },
+      {
+        "name": "priorOutliers",
+        "overTitle": "Prior Distribution",
+        "title": "Outliers",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "priorProb",
+        "title": "P(M)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "postProb",
+        "title": "P(M|data)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "marglik",
+        "title": "log(MargLik)",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF",
+        "title": "Inclusion BF",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Models Overview"
+}
