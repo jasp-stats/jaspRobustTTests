@@ -17,6 +17,7 @@
 # jaspRobustTTests (development version)
 
 ## Fixed
+* Correct the outlier-prior label to degrees of freedom minus two, matching the RoBTT parameterization.
 * Rows with a dependent variable value but no group no longer stop the analyses; they are left out and counted in the note about removed observations ([Issue #4721](https://github.com/jasp-stats/jasp-issues/issues/4721)).
 
 ---

@@ -33,7 +33,7 @@ ColumnLayout
 			case "modelsEffectNull":			qsTr("Effect (null)"); break;
 			case "modelsUnequalVariances":		qsTr("Unequal variances (precision allocation)"); break;
 			case "modelsUnequalVariancesNull":	qsTr("Unequal variances (null)"); break;
-			case "modelsOutliers":				qsTr("Outliers (degrees of freedom + 2)"); break;
+			case "modelsOutliers":				qsTr("Outliers (degrees of freedom - 2)"); break;
 			case "modelsOutliersNull":			qsTr("Outliers (null)"); break;
 			case "modelCommonMean":				qsTr("Common mean"); break;
 			case "modelCommonVariance":			qsTr("Common variance"); break;
