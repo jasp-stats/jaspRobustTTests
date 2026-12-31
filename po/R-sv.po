@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspRobustTTests 0.96.2.1\n"
 "POT-Creation-Date: 2026-12-26 02:49\n"
-"PO-Revision-Date: 2026-12-31 07:32+0000\n"
+"PO-Revision-Date: 2026-12-31 09:13+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
@@ -37,45 +37,53 @@ msgstr "R-hatt"
 
 msgid "The effect size corresponds to the standardized mean difference of group '%1$s' - '%2$s'."
 msgstr ""
+"Effektstorleken är den standardiserade medelvärdesskillnaden mellan grupp "
+"”%1$s” och grupp ”%2$s” (den första minus den andra)."
 
 msgid "The standard deviation ratio corresponds to the ratio of standard deviations of group '%1$s' / '%2$s'."
 msgstr ""
+"Kvoten mellan standardavvikelserna motsvarar standardavvikelsen i grupp ”%1$s"
+"” delad med standardavvikelsen i grupp ”%2$s”."
 
 msgid "The precision allocation corresponds to the proportion of total precision allocated to group '%1$s'."
 msgstr ""
+"Precisionsfördelningen motsvarar andelen av den totala precisionen som "
+"tilldelas grupp ”%1$s”."
 
 msgid "Effect size (%s)"
-msgstr ""
+msgstr "Effektstorlek (%s)"
 
 msgid "Precision allocation (%s)"
-msgstr ""
+msgstr "Precisionsfördelning (%s)"
 
 msgid "Degrees of freedom (%s)"
-msgstr ""
+msgstr "Frihetsgrader (%s)"
 
 msgid "Prior Plots"
-msgstr ""
+msgstr "Priordiagram"
 
 msgid "Effect"
 msgstr "Effekt"
 
 msgid "Unequal variances"
-msgstr ""
+msgstr "Olika varianser"
 
 msgid "Outliers"
-msgstr ""
+msgstr "Extremvärden"
 
 msgid "Null"
-msgstr ""
+msgstr "Nollhypotes"
 
 msgid "Alternative"
-msgstr ""
+msgstr "Alternativhypotes"
 
 msgid "Model Preview"
-msgstr ""
+msgstr "Modellförhandsvisning"
 
 msgid "Please specify a prior distribution for each parameter in the Models specification section (either null or alternative)."
 msgstr ""
+"Ange en priorfördelning för varje parameter under ”Modeller” (för "
+"nollhypotesen eller alternativhypotesen)."
 
 msgid "Model Summary"
 msgstr "Modellsammanfattning"
@@ -87,34 +95,35 @@ msgid "P(M)"
 msgstr "P(M)"
 
 msgid "This analysis uses MCMC and might require a prolonged time to complete."
-msgstr ""
+msgstr "Den här analysen använder MCMC och kan ta lång tid att slutföra."
 
 msgid "Model Specification Preview"
-msgstr ""
+msgstr "Förhandsvisning av modellspecifikationen"
 
 msgid "Prior Distribution"
 msgstr "Priorfördelning"
 
 msgid "Distribution"
-msgstr ""
+msgstr "Fördelning"
 
 msgid "The analysis will estimate multiple models using MCMC and might require a prolonged time to complete."
 msgstr ""
+"Analysen skattar flera modeller med MCMC och kan ta lång tid att slutföra."
 
 msgid "Summary"
-msgstr ""
+msgstr "Sammanfattning"
 
 msgid "Conditional Estimates"
-msgstr ""
+msgstr "Villkorade skattningar"
 
 msgid "Inclusion BF"
 msgstr "Inklusions-BF"
 
 msgid "Exclusion BF"
-msgstr ""
+msgstr "Exklusions-BF"
 
 msgid "log(Inclusion BF)"
-msgstr ""
+msgstr "log(Inklusions-BF)"
 
 msgid "P(M|data)"
 msgstr "P(M|data)"
@@ -123,91 +132,93 @@ msgid "Warning:"
 msgstr "Varning:"
 
 msgid "%i observations were removed due to missing values."
-msgstr ""
+msgstr "%i observationer togs bort på grund av saknade värden."
 
 msgid "Model Averaged Estimates"
-msgstr ""
+msgstr "Skattningar med modellmedelvärdesbildning"
 
 msgid "Models Overview"
-msgstr ""
+msgstr "Modellöversikt"
 
 msgid "BF%s"
-msgstr ""
+msgstr "BF%s"
 
 msgid "log(BF%s)"
-msgstr ""
+msgstr "log(BF%s)"
 
 msgid "log(MargLik)"
-msgstr ""
+msgstr "log(MargLik)"
 
 msgid "Individual Models Summary"
-msgstr ""
+msgstr "Sammanfattning av enskilda modeller"
 
 msgid "Model #"
-msgstr ""
+msgstr "Modell nr"
 
 msgid "Priors"
-msgstr ""
+msgstr "Priorfördelningar"
 
 msgid "Information"
-msgstr ""
+msgstr "Information"
 
 msgid "Model Estimates"
-msgstr ""
+msgstr "Modellskattningar"
 
 msgid "Model %i"
-msgstr ""
+msgstr "Modell %i"
 
 msgid "Model %1$i does not exist. Select one of the models between 1 and %2$i."
-msgstr ""
+msgstr "Modell %1$i finns inte. Välj en modell mellan 1 och %2$i."
 
 msgid "Posterior Distribution Plots"
-msgstr ""
+msgstr "Diagram över posteriorfördelningar"
 
 msgid "Conditional"
-msgstr ""
+msgstr "Villkorad"
 
 msgid "Model Averaged"
-msgstr ""
+msgstr "Med modellmedelvärdesbildning"
 
 msgid "Effect Size Estimate"
-msgstr ""
+msgstr "Skattning av effektstorlek"
 
 msgid "Heterogeneity Estimate (Precision Allocation)"
-msgstr ""
+msgstr "Skattning av heterogenitet (precisionsfördelning)"
 
 msgid "Outliers Estimate (Degrees of Freedom)"
-msgstr ""
+msgstr "Skattning av extremvärden (frihetsgrader)"
 
 msgid "Diagnostics"
 msgstr "Diagnostik"
 
 msgid "Models Diagnostics Overview"
-msgstr ""
+msgstr "Översikt över modelldiagnostik"
 
 msgid "min(ESS)"
-msgstr ""
+msgstr "min(ESS)"
 
 msgid "max(R-hat)"
-msgstr ""
+msgstr "max(R-hatt)"
 
 msgid "MCMC Diagnostics plots are created once both the plotted parameter ('Plot') and the plot type ('Type') options are selected."
 msgstr ""
+"MCMC-diagnostikdiagram skapas när både parametern som ska visas (”Diagram”) "
+"och diagramtypen (”Typ”) har valts."
 
 msgid "Heterogeneity (Precision Allocation)"
-msgstr ""
+msgstr "Heterogenitet (precisionsfördelning)"
 
 msgid "Outliers (Degrees of Freedom)"
-msgstr ""
+msgstr "Extremvärden (frihetsgrader)"
 
 msgid "Trace plots"
-msgstr ""
+msgstr "Spårdiagram"
 
 msgid "Average autocorrelations"
-msgstr ""
+msgstr "Genomsnittliga autokorrelationer"
 
 msgid "Posterior samples densities"
-msgstr ""
+msgstr "Tätheter för posteriordragningar"
 
 msgid "Model %i does not contain any of the selected parameters."
-msgstr ""
+msgstr "Modell %i innehåller ingen av de valda parametrarna."
