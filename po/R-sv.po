@@ -2,35 +2,38 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspRobustTTests 0.96.2.1\n"
 "POT-Creation-Date: 2026-12-26 02:49\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-31 07:32+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
+"jasprobustttests-r/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "%s%% CI"
-msgstr ""
+msgstr "%s %% intervall"
 
 msgid "Mean"
-msgstr ""
+msgstr "Medelvärde"
 
 msgid "Median"
-msgstr ""
+msgstr "Median"
 
 msgid "Lower"
-msgstr ""
+msgstr "Nedre"
 
 msgid "Upper"
-msgstr ""
+msgstr "Övre"
 
 msgid "ESS"
-msgstr ""
+msgstr "ESS"
 
 msgid "R-hat"
-msgstr ""
+msgstr "R-hatt"
 
 msgid "The effect size corresponds to the standardized mean difference of group '%1$s' - '%2$s'."
 msgstr ""
@@ -54,7 +57,7 @@ msgid "Prior Plots"
 msgstr ""
 
 msgid "Effect"
-msgstr ""
+msgstr "Effekt"
 
 msgid "Unequal variances"
 msgstr ""
@@ -75,13 +78,13 @@ msgid "Please specify a prior distribution for each parameter in the Models spec
 msgstr ""
 
 msgid "Model Summary"
-msgstr ""
+msgstr "Modellsammanfattning"
 
 msgid "Models"
-msgstr ""
+msgstr "Modeller"
 
 msgid "P(M)"
-msgstr ""
+msgstr "P(M)"
 
 msgid "This analysis uses MCMC and might require a prolonged time to complete."
 msgstr ""
@@ -90,7 +93,7 @@ msgid "Model Specification Preview"
 msgstr ""
 
 msgid "Prior Distribution"
-msgstr ""
+msgstr "Priorfördelning"
 
 msgid "Distribution"
 msgstr ""
@@ -105,7 +108,7 @@ msgid "Conditional Estimates"
 msgstr ""
 
 msgid "Inclusion BF"
-msgstr ""
+msgstr "Inklusions-BF"
 
 msgid "Exclusion BF"
 msgstr ""
@@ -114,10 +117,10 @@ msgid "log(Inclusion BF)"
 msgstr ""
 
 msgid "P(M|data)"
-msgstr ""
+msgstr "P(M|data)"
 
 msgid "Warning:"
-msgstr ""
+msgstr "Varning:"
 
 msgid "%i observations were removed due to missing values."
 msgstr ""
@@ -177,7 +180,7 @@ msgid "Outliers Estimate (Degrees of Freedom)"
 msgstr ""
 
 msgid "Diagnostics"
-msgstr ""
+msgstr "Diagnostik"
 
 msgid "Models Diagnostics Overview"
 msgstr ""
